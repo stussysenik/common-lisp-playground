@@ -1,0 +1,16 @@
+# SBCL compiled files
+*.fasl
+*.fas
+*.lib
+*.o
+
+# Editor backups
+*~
+\#*\#
+.\#*
+
+# macOS
+.DS_Store
+
+# SLIME/SLY
+*.swank-history
